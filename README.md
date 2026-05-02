@@ -1,2 +1,2 @@
-# Git-Demo
+# Github Demo
 Basics of git hub
